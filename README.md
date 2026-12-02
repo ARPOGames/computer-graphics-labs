@@ -1,25 +1,20 @@
-# Компьютерная графика — вариант 5
+# Lab 5 — Pixel transformations (variant 5)
 
-Программы для лабораторных работ 1–4. В каждой папке находится отдельная программа `main.py` и пример результата.
+Raises contrast for pixels whose HSV brightness is above 20%, then combines the image and a second layer with the Multiply blend mode.
 
-## Установка
+## Run
 
-Нужен Python 3. Установите Pillow:
+From this folder, install dependencies and start the GUI:
 
-```bash
+```text
 python -m pip install -r requirements.txt
+python main.py --gui
 ```
 
-## Запуск
+The command line version is also available:
 
-Откройте терминал в папке нужной лабораторной и выполните `python main.py`.
-Лабораторные 1 и 2 читают `source_photo.png` из своей папки. Результаты сохраняются рядом с программой. ЛР1 также сохраняет текстовый PBM-файл `result.pbm`.
+```text
+python main.py --input assets/source.png --overlay assets/overlay.png --output results
+```
 
-## Состав
-
-- `lab1` — обработка пикселей и сохранение в текстовом PBM (P1);
-- `lab2` — перенос круглого фрагмента в центр нового изображения и график `y = exp(x)`;
-- `lab3` — сравнение алгоритмов растеризации отрезков;
-- `lab4` — построение салиннона алгоритмами окружностей.
-
-Каждый `main.py` автономен и запускается отдельно.
+The program saves `contrast.png` and `result.png` to the output folder.
